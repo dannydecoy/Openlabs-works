@@ -1,0 +1,10 @@
+
+
+
+{
+    "name": "Lucy",
+    "age": 12,
+    "hobbies": ["eating", "laughing", "crying"],
+    "is_married": false,
+    "any_children": true
+}

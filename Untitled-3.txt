@@ -1,0 +1,6 @@
+def say_hi(name, age):
+    print("Hello " + name + " , you're " + str(age) + " years old.") 
+
+
+say_hi("Mike", 24)
+say_hi("Steve", 63)

@@ -1,0 +1,26 @@
+account_name = "Daniel Stewart"
+account_password = "Dante"
+user_type1= "admin" 
+user_type2 = "user"
+
+
+
+user_account_name = (input("Enter your name:"))
+user_account_password =(input("Enter your password:"))
+user_user_type = (input("admin/user?:"))
+
+if account_name == user_account_name and account_password == user_account_password and user_type1== user_user_type:
+    print("Login successful!!!")
+else:
+    print("Login unsuccessful!!!!!")
+
+    if account_name != user_account_name:
+        print("Incorrect Account name!!!")
+
+    if  account_password != user_account_password:
+        print("Incorrect Account Password!!!")  
+
+    if  user_type1 != user_user_type : 
+        print("Wrong User!!!")
+        print("Please try again!!!")
+  
